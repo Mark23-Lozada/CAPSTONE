@@ -1,20 +1,10 @@
-﻿:root {
+@import "./brand-tokens.css";
+
+:root {
     --font-sans: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
 
-    /* Valta brand palette from public/assets/logo.jpg */
-    --valta-orange: #FF8500;
-    --valta-orange-deep: #F05A00;
-    --valta-orange-light: #FFB347;
-    --valta-orange-hover: #F05A00;
-    --valta-orange-active: #D84F00;
-    --valta-ink: #202124;
-    --valta-muted: #526072;
-    --valta-subtle: #64748b;
-    --valta-bg: #ffffff;
-    --valta-surface: #ffffff;
-    --valta-border: #dce4ee;
-    --valta-input-border: #d3dce7;
 }
+
 
 @font-face {
     font-family: 'Manrope';

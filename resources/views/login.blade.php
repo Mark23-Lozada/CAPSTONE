@@ -72,17 +72,11 @@
                 @endunless
 
                 <form
-                    @if (Route::has('login'))
-                        action="{{ route('login') }}" method="post"
-                    @else
-                        action="#login" method="post" data-auth-unavailable
-                    @endif
+                    action="{{ route('login.store') }}" method="post"
                     aria-label="Login form"
                     class="auth-form"
                 >
-                    @if (Route::has('login'))
-                        @csrf
-                    @endif
+                    @csrf
 
                     <div class="field-group">
                         <div class="field-header">

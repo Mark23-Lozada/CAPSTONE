@@ -1,0 +1,17 @@
+:root {
+    --valta-orange: #FF8500;
+    --valta-orange-deep: #F05A00;
+    --valta-orange-light: #FFB347;
+    --valta-orange-hover: #F05A00;
+    --valta-orange-active: #D84F00;
+    --valta-blue: #08498B;
+    --valta-blue-hover: #06396D;
+    --valta-blue-active: #04284D;
+    --valta-ink: #202124;
+    --valta-muted: #526072;
+    --valta-subtle: #64748B;
+    --valta-bg: #FFFFFF;
+    --valta-surface: #FFFFFF;
+    --valta-border: #DCE4EE;
+    --valta-input-border: #D3DCE7;
+}
